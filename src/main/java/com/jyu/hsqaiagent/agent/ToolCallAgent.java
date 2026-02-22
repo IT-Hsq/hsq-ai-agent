@@ -122,7 +122,7 @@ public class ToolCallAgent extends ReActAgent {
         // 判断是否调用了终止工具
         boolean terminateToolCalled = toolResponseMessage.getResponses().stream()
                 .anyMatch(response -> response.name().equals("doTerminate"));
-        if (terminateToolCalled) {
+        if (terminateToolCalled) { 
             // 任务结束，更改状态
             setState(AgentState.FINISHED);
         }

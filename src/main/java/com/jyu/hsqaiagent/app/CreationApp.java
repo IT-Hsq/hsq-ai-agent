@@ -109,7 +109,7 @@ public class CreationApp {
                         .param(CHAT_MEMORY_RETRIEVE_SIZE_KEY, 5))
                 //问答拦截器
                 .advisors(new QuestionAnswerAdvisor(mediaCreationAppVectorStore))
-                .advisors(MediaCreationAppRagCustomAdvisorFactory.createLoveAppRagCustomAdvisor(mediaCreationAppVectorStore,"单身"))
+                .advisors(MediaCreationAppRagCustomAdvisorFactory.createLoveAppRagCustomAdvisor(mediaCreationAppVectorStore,"创作"))
                 .call()
                 .chatResponse();
         String content = chatResponse.getResult().getOutput().getText();
